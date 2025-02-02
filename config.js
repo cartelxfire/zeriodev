@@ -1,6 +1,6 @@
 module.exports = {
     app: {
-        token: 'xxx',
+        token: '7577880636:AAF39jqS8ltbTJzwEw33o7_UN0ZX-RUD43s',
         playing: 'by the Community ❤️',
         global: true,
         guild: 'xxx',
